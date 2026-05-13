@@ -1,0 +1,8 @@
+{
+  "name": "RentFlow",
+  "description": "A streamlined, local-first rent management system for tracking properties, tenants, and payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

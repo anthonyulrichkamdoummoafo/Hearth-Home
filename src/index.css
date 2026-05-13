@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #fdfcf9;
+  --color-text-primary: #3d3d33;
+  --color-text-secondary: #4a4a40;
+  --color-text-tertiary: #8a8a7a;
+  --color-border-tertiary: #f0efea;
+  --color-border-secondary: #e0dfd5;
+  --color-background-info: #eef2ff;
+  --color-text-info: #4f46e5;
+  --color-text-success: #059669;
+  --color-text-warning: #d97706;
+  --color-text-danger: #dc2626;
+  
+  /* Additional colors for calendar events */
+  --color-event-payment: #d1fae5;
+  --color-event-payment-text: #065f46;
+  --color-event-late: #fee2e2;
+  --color-event-late-text: #991b1b;
+  --color-event-relance: #fef3c7;
+  --color-event-relance-text: #92400e;
+  --color-event-tenant: #f3e8ff;
+  --color-event-tenant-text: #6b21a8;
+  --color-event-monthly: #f0fdf4;
+  --color-event-monthly-text: #166534;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-calendar-bg-primary: var(--color-background-primary);
+  --color-calendar-bg-secondary: var(--color-background-secondary);
+  --color-calendar-text-primary: var(--color-text-primary);
+  --color-calendar-text-secondary: var(--color-text-secondary);
+  --color-calendar-text-tertiary: var(--color-text-tertiary);
+  --color-calendar-border-tertiary: var(--color-border-tertiary);
+  --color-calendar-border-secondary: var(--color-border-secondary);
+  --color-calendar-bg-info: var(--color-background-info);
+  --color-calendar-text-info: var(--color-text-info);
+  --color-calendar-text-success: var(--color-text-success);
+  --color-calendar-text-warning: var(--color-text-warning);
+  --color-calendar-text-danger: var(--color-text-danger);
+  
+  --color-ev-payment: var(--color-event-payment);
+  --color-ev-payment-text: var(--color-event-payment-text);
+  --color-ev-late: var(--color-event-late);
+  --color-ev-late-text: var(--color-event-late-text);
+  --color-ev-relance: var(--color-event-relance);
+  --color-ev-relance-text: var(--color-event-relance-text);
+  --color-ev-tenant: var(--color-event-tenant);
+  --color-ev-tenant-text: var(--color-event-tenant-text);
+  --color-ev-monthly: var(--color-event-monthly);
+  --color-ev-monthly-text: var(--color-event-monthly-text);
+}
+
+@layer base {
+  body {
+    @apply bg-[#fdfcf9] text-[#4a4a40] antialiased font-sans;
+  }
+}
+
+.glass-card {
+  @apply bg-white rounded-[32px] border border-[#e0dfd5] shadow-sm;
+}
+
+.metric-card {
+  @apply bg-[#f5f5f0] p-6 rounded-[32px] border border-[#e0dfd5];
+}
+
+.sidebar-active {
+  @apply bg-[#6b6b52] text-white;
+}
+
+.btn-primary {
+  @apply bg-[#5a5a40] text-white px-6 py-2 rounded-full text-sm font-medium shadow-lg shadow-[#5a5a40]/20 hover:bg-[#4a4a30] transition-all;
+}
+
+.btn-secondary {
+  @apply bg-white border border-[#d4d3c4] px-4 py-2 rounded-full text-sm font-medium text-[#4a4a40] hover:bg-[#fdfcf9] transition-all;
+}
